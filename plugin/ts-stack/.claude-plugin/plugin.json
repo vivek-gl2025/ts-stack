@@ -1,0 +1,9 @@
+{
+  "name": "ts-stack",
+  "version": "0.3.0",
+  "description": "Rattle-style verified TS stack guard: per-edit tsc / lean checks plus the rattle fast audit (pure-core subset, @lean citations, Mastra boundaries, no sorry/admit/axiom); /ts-check runs the full 5-gate verify, /rattle-new scaffolds. Skill and scripts live in ~/.claude/skills/ts-stack.",
+  "author": {
+    "name": "Vivek N"
+  },
+  "hooks": "./hooks/hooks.json"
+}
